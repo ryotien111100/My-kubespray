@@ -4,3 +4,4 @@ collections:
   - name: ansible.posix
   - name: kubernetes.core
   - name: ansible.utils
+  - name: community.crypto
